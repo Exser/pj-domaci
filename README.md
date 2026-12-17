@@ -16,7 +16,6 @@ Rješenje OpenCV zadatka: za svaku mikroskopsku sliku presjeka prstena program p
 detect_particles.py   # kompletna implementacija (Python + OpenCV + NumPy)
 grade.py              # dobijena skripta za ocjenjivanje
 predictions/          # izlazni CSV fajlovi za date slike (V1.csv ... V6.csv)
-viz/                  # date slike sa iscrtanim detekcijama (crveno)
 requirements.txt      # spisak biblioteka potrebnih za rad programa
 ```
 
@@ -74,4 +73,3 @@ Obrada svih 6 slika traje oko 15s (2 jezgra). Testirano sa Python 3.13, OpenCV 5
 
 
 **NAPOMENA:** Folderi "gt/" i "images/" nisu uključeni u repozitorijum kako bi se smanjila njegova veličina. Pretpostavlja se da ih korisnik već ima na računaru i da zna njihovu putanju.
-

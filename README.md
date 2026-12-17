@@ -13,7 +13,7 @@ Rješenje OpenCV zadatka: za svaku mikroskopsku sliku presjeka prstena program p
 
 
 ```
-detect\\\\\\\\\\\\\\\_particles.py   # kompletna implementacija (Python + OpenCV + NumPy)
+detect_particles.py   # kompletna implementacija (Python + OpenCV + NumPy)
 grade.py              # dobijena skripta za ocjenjivanje
 predictions/          # izlazni CSV fajlovi za date slike (V1.csv ... V6.csv)
 viz/                  # date slike sa iscrtanim detekcijama (crveno)
@@ -50,7 +50,7 @@ Ocjena dobijena skriptom `grade.py` nad datim referentnim anotacijama:
 
 
 
-Folderi "images/" i "gt/" se prebace u folder repozitorijuma (ili se umjesto datog filepath-a u komande piše njihova putanja), pa zatim:
+Folderi "images/" i "gt/" se prebace u folder repozitorijuma (ili se umjesto datog FILEPATH-a u komande piše njihova putanja), pa zatim:
 
 
 
@@ -58,10 +58,10 @@ Folderi "images/" i "gt/" se prebace u folder repozitorijuma (ili se umjesto dat
 pip install -r requirements.txt
 
 # detekcija: jedan CSV po slici, istog imena kao slika
-python3 detect\\\\\\\_particles.py images/ predictions/
+python3 detect_particles.py images/ predictions/
 
 # opciono: i slike sa iscrtanim boxovima, i dva paralelna procesa
-python3 detect\\\\\\\_particles.py images/ predictions/ --viz viz/ --jobs 2
+python3 detect_particles.py images/ predictions/ --viz viz/ --jobs 2
 
 # ocjenjivanje
 python3 grade.py gt/ predictions/
